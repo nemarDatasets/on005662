@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on005662",
-  "source": "openneuro",
-  "source_id": "ds005662",
+  "pipeline_stage": "validated",
   "title": "A comprehensive EEG dataset for investigating\nvisual touch perception",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Sophie Smit": {},
     "Almudena Ramírez-Haro": {},
@@ -12,27 +12,77 @@
     "Genevieve L. Quek": {},
     "Tijl Grootswagers": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005662.v2.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on005662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.0.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "This research was supported by Australian Research Council grants DP220103047 (MV) and DE230100380 (TG)."
+      "funder_name": "Australian Research Council",
+      "award_number": "DP220103047"
+    },
+    {
+      "funder_name": "Australian Research Council",
+      "award_number": "DE230100380"
     }
   ],
-  "acknowledgements": "We thank our participants and funding sources."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".R",
+    ".bdf",
+    ".csv",
+    ".fif",
+    ".json",
+    ".mp4",
+    ".pdf",
+    ".png",
+    ".py",
+    ".tsv",
+    ".txt"
+  ],
+  "description": "This dataset contains 64-channel EEG recordings from participants viewing rapid streams of videos depicting touch to a hand, adapted from the Validated Touch-Video Database. It comprises 32 sequences with 2880 non-target trials (90 unique videos, each shown 8 times) plus target trials showing touch to an object. Questionnaire responses were also collected. The data support investigation of the neural basis of visual touch perception.",
+  "methods_description": "EEG was recorded with a 64-channel Biosemi Active Two system at 2048 Hz using 10-20 standard caps. Participants viewed rapid streams of touch videos with a 200 ms inter-trial interval, and the task lasted about 55 minutes including breaks. Stimuli were presented using Python and PsychoPy 2023.3.1. Data collection took place at The MARCS Institute, Sydney.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "touch perception"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "rapid serial visual presentation"
+    },
+    {
+      "term": "video stimuli"
+    },
+    {
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
+    }
+  ],
+  "source_hash": "8fe142b7ebfe1cdf15758130e4cbf0ccf21768f814041ddf7c4a51398a28b756"
 }
