@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A comprehensive EEG dataset for investigating\nvisual touch perception",
-  "description": "This dataset contains 64-channel EEG recorded while participants viewed rapid streams of videos depicting touch to a hand, adapted from the Validated Touch-Video Database. It comprises 32 sequences with 2880 non-target trials (90 unique videos, each shown 8 times) plus target trials showing touch to an object, along with questionnaire responses. It supports investigation of the neural dynamics of visual touch perception.",
-  "methods_description": "EEG was recorded with a 64-channel Biosemi Active Two system at 2048 Hz using 10-20 standard caps. Stimuli were presented with Python and PsychoPy 2023.3.1 in rapid serial visual presentation streams with a 200 ms inter-trial interval. The task lasted about 55 minutes including breaks.",
+  "description": "A 64-channel EEG dataset recorded while participants viewed rapid streams of videos depicting touch to a hand, adapted from the Validated Touch-Video Database. The dataset supports research on the neural basis of visual touch perception and includes questionnaire responses. Data were collected at the MARCS Institute in Sydney, Australia.",
+  "methods_description": "EEG was recorded with a 64-channel Biosemi Active Two system at 2048 Hz using 10-20 standard caps. Participants viewed 32 sequences containing 2880 non-target trials (90 unique videos, each shown 8 times) plus a variable number of target trials showing touch to an object, with a 200 ms inter-trial interval. The task lasted about 55 minutes including breaks. Stimuli were presented with Python and PsychoPy 2023.3.1.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
-      "term": "rapid serial visual presentation"
+      "term": "video stimuli"
     },
     {
-      "term": "video stimuli"
+      "term": "rapid serial visual presentation"
     }
   ],
   "related_identifiers": [
@@ -74,12 +74,13 @@
     ".csv",
     ".fif",
     ".json",
+    ".md",
     ".mp4",
     ".pdf",
     ".png",
     ".py",
     ".tsv",
-    ".txt"
+    ".yml"
   ],
-  "source_hash": "8fe142b7ebfe1cdf15758130e4cbf0ccf21768f814041ddf7c4a51398a28b756"
+  "source_hash": "3942e9a6de6e07672f823413283840642afb41cc567182a72b2d8716443315fa"
 }
